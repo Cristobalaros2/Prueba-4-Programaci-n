@@ -1,0 +1,191 @@
+.plato-card {
+  background: #fafafa;
+  border: 1px solid #e0e0e0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  width: 260px;
+}
+
+.plato-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(0, 139, 139, 0.2);
+}
+
+.plato-card.no-disponible {
+  opacity: 0.6;
+  filter: grayscale(40%);
+}
+
+.plato-img-container {
+  position: relative;
+  width: 100%;
+  height: 160px;
+  overflow: hidden;
+}
+
+.plato-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.plato-card:hover .plato-img {
+  transform: scale(1.08);
+}
+
+.badge-agotado {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #e74c3c;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badge-id {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-family: monospace;
+}
+
+.plato-info {
+  padding: 14px 16px 16px;
+}
+
+.plato-nombre {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #2c3e50;
+  line-height: 1.3;
+}
+
+.plato-precio {
+  margin-bottom: 12px;
+}
+
+.precio-valor {
+  font-size: 24px;
+  font-weight: 800;
+  color: #008b8b;
+  font-family: 'Courier New', monospace;
+}
+
+.precio-editar {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.input-precio {
+  width: 110px;
+  padding: 7px 10px;
+  border: 2px solid #bdc3c7;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: 'Courier New', monospace;
+  transition: border-color 0.2s;
+}
+
+.input-precio:focus {
+  border-color: #008b8b;
+  outline: none;
+}
+
+.btn-apply {
+  padding: 7px 14px;
+  background: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.btn-apply:hover {
+  background: #219a52;
+}
+
+.btn-discard {
+  padding: 7px 14px;
+  background: #95a5a6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.btn-discard:hover {
+  background: #7f8c8d;
+}
+
+.plato-acciones {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.btn-editar,
+.btn-toggle,
+.btn-remove {
+  padding: 7px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.btn-editar {
+  background: #f39c12;
+  color: #fff;
+}
+
+.btn-editar:hover {
+  background: #e67e22;
+  transform: scale(1.05);
+}
+
+.btn-toggle {
+  background: #3498db;
+  color: white;
+}
+
+.btn-toggle:hover {
+  background: #2980b9;
+  transform: scale(1.05);
+}
+
+.btn-remove {
+  background: #e74c3c;
+  color: white;
+}
+
+.btn-remove:hover {
+  background: #c0392b;
+  transform: scale(1.05);
+}

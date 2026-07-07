@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background: #eef2f3;
+  color: #333;
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  padding: 16px 20px;
+}
+
+.estado-carga {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 20px;
+  gap: 20px;
+}
+
+.spinner {
+  width: 44px;
+  height: 44px;
+  border: 5px solid #d5dfe0;
+  border-top-color: #008b8b;
+  border-radius: 50%;
+  animation: girar 0.7s linear infinite;
+}
+
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.carga-texto {
+  font-size: 16px;
+  color: #7f8c8d;
+  font-weight: 500;
+}
+
+.estado-error {
+  text-align: center;
+  padding: 80px 20px;
+  background: white;
+  border-radius: 16px;
+  max-width: 400px;
+  margin: 40px auto;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.error-icono {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.error-mensaje {
+  font-size: 16px;
+  color: #e74c3c;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.btn-reintentar-error {
+  padding: 10px 28px;
+  background: linear-gradient(135deg, #008b8b, #00a9a9);
+  color: white;
+  border: none;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.btn-reintentar-error:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 16px rgba(0, 139, 139, 0.4);
+}
+
+.pie-pagina {
+  text-align: center;
+  padding: 18px;
+  background: #2c3e50;
+  color: #95a5a6;
+  font-size: 13px;
+  letter-spacing: 0.3px;
+}
